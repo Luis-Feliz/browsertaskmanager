@@ -152,7 +152,9 @@ h1, h2{
 /* Taskmanager Css */
 
 .task-table {
-    overflow-x: auto;
+    width: 100%; 
+    border: 1px solid black; 
+    overflow-x: scroll; 
     max-width: 90px;
     padding-right: 10px;
 }
