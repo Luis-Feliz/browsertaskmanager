@@ -154,8 +154,8 @@ h1, h2{
 .task-table {
     width: 100%; 
     border: 1px solid black; 
-    overflow-x: scroll; 
-    max-width: 100px;
+    overflow-x: auto; 
+    max-width: fit-content;
 }
 
 .task-form {
@@ -167,7 +167,7 @@ h1, h2{
 .task-list {
     border: 1px solid #ddd;
     padding: 10px;
-    max-height: 250px;
+    max-height: fit-content;
     height: 40%;
     overflow-y: auto;
     width: 100px;
