@@ -172,7 +172,6 @@ h1, h2{
     height: 100%;
     overflow-y: auto;
     overflow-x: auto;
-    width: 100%;
 }
 
 .task {
