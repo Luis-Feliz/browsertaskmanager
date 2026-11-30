@@ -168,9 +168,10 @@ h1, h2{
     border: 1px solid #ddd;
     padding: 10px;
     max-height: fit-content;
+    max-width: 200px;
     height: 40%;
     overflow-y: auto;
-    width: 100px;
+    width: 20%;
 }
 
 .task {
