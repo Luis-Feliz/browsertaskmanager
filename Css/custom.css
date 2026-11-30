@@ -155,6 +155,7 @@ h1, h2{
     width: 100%; 
     border: 1px solid black; 
     overflow-x: scroll; 
+    max-width: 20px;
 }
 
 .task-form {
@@ -169,6 +170,7 @@ h1, h2{
     max-height: 250px;
     height: 40%;
     overflow-y: auto;
+    width: 100px;
 }
 
 .task {
