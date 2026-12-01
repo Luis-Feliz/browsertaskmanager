@@ -4,7 +4,7 @@ class MyFooter extends HTMLElement
     {
         this.innerHTML = 
         `
-            <table style="border: 1px solid #ccc; width: 100%">
+            <table style="border: 1px solid #ccc; width: 100%; height: 5%">
                 <tr>
                     <td style="text-align: left; width: 20%; border: 1px solid #ccc;">Created by: Luis Feliz</td>
                     <td style="text-align: center; width: 60%; border: 1px solid #ccc;">Want to know more? Follow my progress on other work in my <a href="https://luis-feliz.github.io/"> personal website </a></td>
