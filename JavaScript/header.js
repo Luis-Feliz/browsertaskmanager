@@ -13,7 +13,7 @@ class MyHeader extends HTMLElement
     {
         this.innerHTML = 
         `                
-        <table style="width: 100%; background-color: #522519 ; text-align: center; position: sticky; top: 0; height 20%">
+        <table style="width: 100%; background-color: #522519 ; text-align: center; position: sticky; top: 0; height: 10%">
             <th style= "text-align: left"><!-- 1 -->
                 <!-- Add all page content inside this div if you want the side nav to push page content to the right (not used if you only want the sidenav to sit on top of the page -->
                 <div id="main">
