@@ -26,12 +26,15 @@ class MyHeader extends HTMLElement
             </th>
             <th>
                 <div id="mySidenav" class="sidenav">
+                    
+
+
                     <div style="height: 10%; position: sticky; top: 0; background-color: white; text-align: center;">
                         <a href="../index.html" style=" padding-top: 5%; text-decoration: underline;">Home Page</a>
                         <a href="../Html/Projects.html" style=" padding-top: 5%; text-decoration: underline;">Projects</a>
                     </div>
 
-                    <div style="height: 85%; overflow-y: auto;" id="projectList"></div>
+                    <div id="projectList" style="height: 85%; overflow-y: auto;" ></div>
                     
                     
 
@@ -43,7 +46,6 @@ class MyHeader extends HTMLElement
             </th>
             <th style="text-align: right;">
                 <button class="demo" onclick="location.href='../Html/New_Project.html'" style="text-align: justify;"> New Project</button>
-                
             </th>
         </table>
         `
@@ -96,7 +98,6 @@ async function fetchPostgresData() {
             }
           });          
           const completedTasks = (numerator / denominator) * 100;
-          
           Sidenav.innerHTML += `
             <tr style="">
               <td style="height: 20%; text-align: left"><H1><u><a href="../Html/SubTask.html?projectId=${row.id}">${row.name}</u></H1></td> 
@@ -104,6 +105,24 @@ async function fetchPostgresData() {
             </tr>
           `;
           barFunc(completedTasks, row.id);
+          let sideNavColor = 'linear-gradient(#3D5688, #9DA3B7, #F9D69E, #F6BD73)';
+
+          //TODO: MAKE A GRADIATE THAT CHANGES COLOR BASED ON THE TIME OF DAY
+        let currentHour = new Date().getHours();
+        // Determine the time of day based on the current hour
+        // Morning: 5 AM to 11:59 AM
+        if (currentHour >= 5 && currentHour < 12) {
+            Sidenav.style.background = 'linear-gradient(to top, #3D5688, #9DA3B7, #F9D69E, #F6BD73)'; // Set the background color based on the time of day
+        // Afternoon: 12 PM to 4:59 PM
+        } else if (currentHour >= 12 && currentHour < 17) {
+            Sidenav.style.background = 'linear-gradient(#1D6FD6, #4AA7FF, #9ED3FF, #E3F2FF)'; // Set the background color based on the time of day
+        // Evening: 5 PM to 8:59 PM
+        } else if (currentHour >= 17 && currentHour < 21) {
+            Sidenav.style.background = 'linear-gradient(#150E5C, #5E1D53, #D63940, #F4633C)'; // Set the background color based on the time of day
+        // Night: 9 PM to 4:59 AM
+        } else {
+            Sidenav.style.background = 'linear-gradient(#040409, #050E39, #141852, #282777)'; // Set the background color based on the time of day
+        }
         });
       } 
       catch (error) {
