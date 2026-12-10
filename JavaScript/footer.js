@@ -21,7 +21,6 @@ customElements.define('my-footer', MyFooter);
 async function fetchPostgresData() {
     try {
         const response = await fetch('http://localhost:3000/api/data');
-        const data = await response.json();
         
         const imageChange = document.getElementById('gear-image');
         imageChange.innerHTML = `<img src="../Image/database_file.jpg" alt="A placeholder for the image"  height= 20px weight=100px>`;

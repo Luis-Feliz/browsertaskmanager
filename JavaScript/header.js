@@ -17,10 +17,10 @@ class MyHeader extends HTMLElement
             <th style= "text-align: left"><!-- 1 -->
                 <!-- Add all page content inside this div if you want the side nav to push page content to the right (not used if you only want the sidenav to sit on top of the page -->
                 <div id="main">
-                    <div class="container" onclick="toggleNav()">
-                    <div class="bar1"></div>
-                    <div class="bar2"></div>
-                    <div class="bar3"></div>
+                    <div class="container" onclick="myFunction(); toggleNav()">
+                        <div class="bar1"></div>
+                        <div class="bar2"></div>
+                        <div class="bar3"></div>
                     </div>
                 </div>
             </th>
@@ -48,12 +48,12 @@ class MyHeader extends HTMLElement
         `
     }
 }
-
 customElements.define('my-header', MyHeader);
 
-
-function toggleNav() {
-    var element = document.getElementById("mySidenav"); 
+function myFunction() {
+    document.querySelector(".container").classList.toggle("change");
+}
+function toggleNav() { 
     /*if the element is open close it*/  
     if (document.getElementById("mySidenav").style.width == "250px") {
     document.getElementById("mySidenav").style.width = "0";
@@ -98,8 +98,9 @@ async function fetchPostgresData() {
           const completedTasks = (numerator / denominator) * 100;
           Sidenav.innerHTML += `
             <tr style="">
-              <td style="height: 20%; text-align: left"><H1><u><a href="../Html/SubTask.html?projectId=${row.id}">${row.name}</u></H1></td> 
-              <td style="height: 20%; text-align: left"><div id="myBar_${row.id}" class="progress-fill">0%</div></td>
+                <br style="height: 5%;">
+                <td style="height: 20%; text-align: left"><H1><u><a href="../Html/SubTask.html?projectId=${row.id}">${row.name}</u></H1></td> 
+                <td style="height: 20%; text-align: left"><div id="myBar_${row.id}" class="progress-fill">0%</div></td>
             </tr>
           `;
           barFunc(completedTasks, row.id);
