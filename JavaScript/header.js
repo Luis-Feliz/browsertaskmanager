@@ -13,7 +13,7 @@ class MyHeader extends HTMLElement
     {
         this.innerHTML = 
         `                
-        <table style="width: 100%; background-color: #522519 ; text-align: center; position: sticky; top: 0; height: 10%">
+        <table style="width: 100%; background-color: #522519 ; text-align: center; position: relative; top: 0;">
             <th style= "text-align: left"><!-- 1 -->
                 <!-- Add all page content inside this div if you want the side nav to push page content to the right (not used if you only want the sidenav to sit on top of the page -->
                 <div id="main">
@@ -26,9 +26,6 @@ class MyHeader extends HTMLElement
             </th>
             <th>
                 <div id="mySidenav" class="sidenav">
-                    
-
-
                     <div style="height: 10%; position: sticky; top: 0; background-color: white; text-align: center;">
                         <a href="../index.html" style=" padding-top: 5%; text-decoration: underline;">Home Page</a>
                         <a href="../Html/Projects.html" style=" padding-top: 5%; text-decoration: underline;">Projects</a>
@@ -53,6 +50,7 @@ class MyHeader extends HTMLElement
 }
 
 customElements.define('my-header', MyHeader);
+
 
 function toggleNav() {
     var element = document.getElementById("mySidenav"); 
