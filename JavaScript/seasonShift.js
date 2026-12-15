@@ -44,7 +44,7 @@ function seasonShift() {
         Sidenav.style.background = 'linear-gradient(to top,rgb(252, 163, 104))'; // Set the background color based on the time of day
     // Afternoon: 12 PM to 4:59 PM
     } else if (currentHour >= 12 && currentHour < 17) {
-        Sidenav.style.background = 'linear-gradient(to bottom, #13007A, #FFFEC4, #FF5014)'; // Set the background color based on the time of day
+        Sidenav.style.background = 'linear-gradient(to bottom, #13007A 10%, #FFFEC4 70%, #FF5014 20%)'; // Set the background color based on the time of day
     // Evening: 5 PM to 8:59 PM
     } else if (currentHour >= 17 && currentHour < 21) {
         Sidenav.style.background = 'linear-gradient(to bottom, , #F4633C, rgb(252, 163, 104))'; // Set the background color based on the time of day
