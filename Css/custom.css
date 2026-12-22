@@ -3,6 +3,10 @@ h1, h2, h3{
   text-align: center;
 }
 
+table, th, td{
+  border: 1px solid black;
+}
+
 /*********************************************************************************************************************************************************/
 /* TimeDoc Formating */
 
@@ -225,4 +229,12 @@ h1, h2, h3{
   position: relative;
   font-size: var(--font-size);
   color: rgb(0, 0, 0, 0.8);
+}
+
+/***************************************************************************************************/
+
+@page {
+  size: letter portrait;   /* auto is the initial value */
+  margin: 0.5mm;  /* this affects the margin in the printer settings */
+  
 }

@@ -7,6 +7,23 @@
       name="description"
       content="High-performance HTML based website template."
     />
+    <style>
+    @page {
+        size: 8.5in 11in;
+        margin: 0;
+        border: 10px solid #000; 
+    }
+
+    @media print {
+        html, body {
+        width: 8.5in;
+        height: 11in;
+        margin: 0;
+        padding: 0;
+        position: absolute;
+        }
+    }
+    </style>
     <link
       href="../Css/custom.css" 
       rel="stylesheet"
@@ -15,72 +32,80 @@
     <script defer src="/_vercel/insights/script.js"></script>
 
     <title>Task Management Demo</title>
-
-    <script src=../JavaScript/header.js></script>
-    <my-header></my-header>
-    <script src="../JavaScript/seasonShift.js"></script>
   </head>
   <!--This is a comment-->
-  <body id="body" onload="seasonShift()">
-    
-    <table style="width: 816px; height: 1056px; text-align: center; margin: 0 auto;"> 
-        <thead>
+  <body>
+    <div style= "border: 1px solid #000; text-align: center; margin: 0 auto;">
+        <table style="border: 1px solid #000; width: 100%; height: 10%;"> 
+            <thead>
+                <tr>
+                    <td style="text-align: left;"><img src="../Image/image placeholder.png" alt="A placeholder for the image" width="20%" height="20%"></td>
+                </tr>
+                <tr>
+                    <th colspan="3" style="text-align: center;" id="proj_name">Project: #Project Name#</th>
+                </tr>
+                <tr>
+                    <td colspan="3" style="text-align: center;" id="description"> #Description for task# </td>
+                </tr>
+            </thead>
+        </table>
+        <table style="border: 1px solid #000; width: 100%; height: 60%;">
             <tr>
-                <td style="text-align: left;"><img src="../Image/image placeholder.png" alt="A placeholder for the image" width="30%" height="20%"></td>
+                <th colspan="3" style="text-align: center;">Project Subtasks:</th>
             </tr>
             <tr>
-                <th style="text-align: left;" id="proj_name">Project: #Project Name#</th>
+                <td>SubTask Name</td> 
+                <td>Catagory</td> 
+                <td>Time</td>
             </tr>
-            <tr>
-                <td style="text-align: left;" id="description"> #Description for task# </td>
-            </tr>
-        </thead>
-
-        <tbody id="timedoc_body"></tbody>
-        <tfoot>
-            <tr>
-                <td>FUN FACTS AND STATS:</td>
-            </tr>
-            <tr>
-                <th> LONGEST SUBTASK: 
-                    <table>
-                        <td id="total_sub_name">#SubTask Name#</td>
-                        <td id="total_sub_time">#SubTask Time#</td>
-                    </table>
-                </th>
-                <th>MOST USED CATEGORY:
-                    <table>
-                        <td id="catagory">#Catagory Name#</td>
-                        <td id="total_cat_tasks">#Total Catagory Tasks#</td>
-                        <td id="total_cat_time">#Total Catagory Time#</td>
-                    </table>
-                </th>
-            </tr>
-            <tr>
-                <th>TOTAL SUBTASKS:
-                    <table>                    
-                        <td id="total_subtasks">#Total Subtasks#</td>
-                    </table>
-                </th>
-                <th>UNSURE 4TH CATEGORY:
-                     <table><td></td></table>
-                </th>
-            </tr>
-            <tr>
-                <th>FINAL STATUS 
-                    <table>
-                        <td>PROJECT STATUS:</td>
-                        <td id="project_status">#Project Status#</td>
-                        <td>TOTAL TIME TAKEN:</td>
-                        <td id="total_time">#Total Project Time#</td>
-                    </table>                
-                </th>
-            </tr>
-            <tr>
-                <td colspan="3">In memory of those who inspired us to create</td>
-            </tr>
-        </tfoot>
-    </table>
+            <tbody id="timedoc_body"></tbody>
+        </table>
+        <table style="border: 1px solid #000; width: 100%; height: 30%;">
+            <tfoot>
+                <tr>
+                    <th colspan="3" style="border: 1px solid #000;">FUN FACTS AND STATS:</th>
+                </tr>
+                <tr>
+                    <th style="border: 1px solid #000;"> LONGEST SUBTASK: 
+                        <table>
+                            <td id="total_sub_name">#SubTask Name#</td>
+                            <td id="total_sub_time">#SubTask Time#</td>
+                        </table>
+                    </th>
+                    <th style="border: 1px solid #000;">MOST USED CATEGORY:
+                        <table>
+                            <td id="catagory">#Catagory Name#</td>
+                            <td id="total_cat_tasks">#Total Catagory Tasks#</td>
+                            <td id="total_cat_time">#Total Catagory Time#</td>
+                        </table>
+                    </th>
+                </tr>
+                <tr>
+                    <th style="border: 1px solid #000;">TOTAL SUBTASKS:
+                        <table>                    
+                            <td id="total_subtasks">#Total Subtasks#</td>
+                        </table>
+                    </th>
+                    <th style="border: 1px solid #000;">UNSURE 4TH CATEGORY:
+                        <table><td></td></table>
+                    </th>
+                </tr>
+                <tr>
+                    <th style="border: 1px solid #000;">FINAL STATUS 
+                        <table>
+                            <td>PROJECT STATUS:</td>
+                            <td id="project_status">#Project Status#</td>
+                            <td>TOTAL TIME TAKEN:</td>
+                            <td id="total_time">#Total Project Time#</td>
+                        </table>                
+                    </th>
+                </tr>
+                <tr>
+                    <td colspan="3" style="border: 1px solid #000; bottom: 0; position: absolute; width: 100%;" >In memory of those who inspired us to create</td>
+                </tr>
+            </tfoot>
+        </table>
+    </div>
     <div id = finish></div>
     
     <script>
@@ -153,18 +178,7 @@
 
                 let highestTotalSeconds = 0;
                 let highesttimename = 'Test Name';
-                
-                bodytable.innerHTML = `
 
-                    <tr>
-                        <th>Project Subtasks:</th>
-                    </tr>
-                    <tr>
-                        <td>SubTask Name</td> 
-                        <td>Catagory</td> 
-                        <td>Time</td>
-                    </tr>
-                `
                 //Run through subtask data to extract every subtask done in project
                 data.subtasks.forEach(row => {
                     if(receivedNumber == row.proj_id){
@@ -343,9 +357,4 @@
     }
     </script>
 </body>
-
-<footer>
-    <script src=../JavaScript/footer.js></script>
-    <my-footer></my-footer>
-</footer>
 </html>
