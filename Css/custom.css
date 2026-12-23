@@ -238,3 +238,16 @@ table, th, td{
   margin: 0.5mm;  /* this affects the margin in the printer settings */
   
 }
+@media print {
+  html, body {
+    width: 8.5in;
+    height: 11in;
+  }
+  .MemoryFooter {
+    position: absolute;
+    border: 1px solid #000;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+  }
+}

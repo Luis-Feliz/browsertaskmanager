@@ -7,23 +7,7 @@
       name="description"
       content="High-performance HTML based website template."
     />
-    <style>
-    @page {
-        size: 8.5in 11in;
-        margin: 0;
-        border: 10px solid #000; 
-    }
 
-    @media print {
-        html, body {
-        width: 8.5in;
-        height: 11in;
-        margin: 0;
-        padding: 0;
-        position: absolute;
-        }
-    }
-    </style>
     <link
       href="../Css/custom.css" 
       rel="stylesheet"
@@ -35,64 +19,57 @@
   </head>
   <!--This is a comment-->
   <body>
-    <div style= "border: 1px solid #000; text-align: center; margin: 0 auto;">
-        <table style="border: 1px solid #000; width: 100%; height: 10%;"> 
+    <div style= "border: 1px solid #000; text-align: center; height: 1037px; width: 100%;">
+        <table style="width: 100%; height: 15%;"> 
             <thead>
                 <tr>
-                    <td style="text-align: left;"><img src="../Image/image placeholder.png" alt="A placeholder for the image" width="20%" height="20%"></td>
-                </tr>
-                <tr>
-                    <th colspan="3" style="text-align: center;" id="proj_name">Project: #Project Name#</th>
-                </tr>
-                <tr>
-                    <td colspan="3" style="text-align: center;" id="description"> #Description for task# </td>
+                    <td colspan="3" style="text-align: center; width: 100%;"><img src="../Image/image placeholder.png" alt="A placeholder for the image" height="20%" width="20%"></td>
                 </tr>
             </thead>
         </table>
-        <table style="border: 1px solid #000; width: 100%; height: 60%;">
+        <table style="border: 1px solid #000; width: 100%; height: 45%; text-align: center;">
+            <tr>
+                <th style="text-align: center; width: 20%; height: 15%;" id="proj_name">Project: #Project Name#</th>
+                <td colspan="2" style="text-align: center; width: 80%; height: 15%;" id="description"> #Description for task# </td>
+            </tr>
             <tr>
                 <th colspan="3" style="text-align: center;">Project Subtasks:</th>
             </tr>
             <tr>
-                <td>SubTask Name</td> 
-                <td>Catagory</td> 
-                <td>Time</td>
+                <td style="width: 33.33%;">SubTask Name</td> 
+                <td style="width: 33.33%;">Catagory</td> 
+                <td style="width: 33.33%;">Time</td>
             </tr>
             <tbody id="timedoc_body"></tbody>
         </table>
-        <table style="border: 1px solid #000; width: 100%; height: 30%;">
+        <table style="border: 1px solid #000; width: 100%; height: 40%; text-align: center;">
             <tfoot>
                 <tr>
                     <th colspan="3" style="border: 1px solid #000;">FUN FACTS AND STATS:</th>
                 </tr>
                 <tr>
-                    <th style="border: 1px solid #000;"> LONGEST SUBTASK: 
-                        <table>
-                            <td id="total_sub_name">#SubTask Name#</td>
-                            <td id="total_sub_time">#SubTask Time#</td>
+                    <th style="border: 1px solid #000; width: 33.33%;"> LONGEST SUBTASK: 
+                        <table style="width: 100%;">
+                            <td style="width: 50%;" id="total_sub_name">#SubTask Name#</td>
+                            <td style="width: 50%;" id="total_sub_time">#SubTask Time#</td>
                         </table>
                     </th>
-                    <th style="border: 1px solid #000;">MOST USED CATEGORY:
-                        <table>
-                            <td id="catagory">#Catagory Name#</td>
-                            <td id="total_cat_tasks">#Total Catagory Tasks#</td>
-                            <td id="total_cat_time">#Total Catagory Time#</td>
+                    <th style="border: 1px solid #000; width: 33.33%;">MOST USED CATEGORY:
+                        <table style="width: 100%;">
+                            <td style="width: 33.33%;" id="catagory">#Catagory Name#</td>
+                            <td style="width: 33.33%;" id="total_cat_tasks">#Total Catagory Tasks#</td>
+                            <td style="width: 33.33%;" id="total_cat_time">#Total Catagory Time#</td>
                         </table>
                     </th>
-                </tr>
-                <tr>
-                    <th style="border: 1px solid #000;">TOTAL SUBTASKS:
-                        <table>                    
+                    <th style="border: 1px solid #000; width: 33.33%;">TOTAL SUBTASKS:
+                        <table style="width: 100%;">                    
                             <td id="total_subtasks">#Total Subtasks#</td>
                         </table>
                     </th>
-                    <th style="border: 1px solid #000;">UNSURE 4TH CATEGORY:
-                        <table><td></td></table>
-                    </th>
                 </tr>
                 <tr>
-                    <th style="border: 1px solid #000;">FINAL STATUS 
-                        <table>
+                    <th colspan="3" style="border: 1px solid #000;">FINAL STATUS 
+                        <table style="width: 100%;">
                             <td>PROJECT STATUS:</td>
                             <td id="project_status">#Project Status#</td>
                             <td>TOTAL TIME TAKEN:</td>
@@ -101,11 +78,12 @@
                     </th>
                 </tr>
                 <tr>
-                    <td colspan="3" style="border: 1px solid #000; bottom: 0; position: absolute; width: 100%;" >In memory of those who inspired us to create</td>
+                    <td colspan="3" style="text-align: center;"><img src="../Image/image placeholder.png" alt="A placeholder for the image" width="10%" height="10%"></td>
                 </tr>
             </tfoot>
         </table>
     </div>
+    <p id="MemoryFooter" style="border: 1px solid #000; text-align: center; width: 100%;">In memory of those who inspired us to create</p>
     <div id = finish></div>
     
     <script>
